@@ -1,0 +1,2 @@
+data/german.data -text
+notebooks/*.ipynb -text
